@@ -1,0 +1,28 @@
+index.js
+  s_9a6e0aad91274d::t_da652af7c88ad1 190
+  s_9a6e0aad91274d::t_f1befac8fa2d0f 209,214,220,224
+  s_9a6e0aad91274d::t_bca705497eb1af 318
+  s_9a6e0aad91274d::t_b25f67c2602093 4
+README.md
+  s_9a6e0aad91274d::t_5a26763d7db530 35-36
+  s_9a6e0aad91274d::t_b47cd3b8dd277b 59
+  s_9a6e0aad91274d::t_f7615c674404ee 147,149
+  s_9a6e0aad91274d::t_29d0480dee26d1 10
+  s_9a6e0aad91274d::t_37d4747dd0343f 143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "44c7486e7a3862d3593a06efd1c69ae5155c27a7",
+  "prompts": {},
+  "sessions": {
+    "s_9a6e0aad91274d": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_ed955f64-cd67-473c-90ea-275cc2bbd322",
+        "model": "auto"
+      },
+      "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    }
+  }
+}
