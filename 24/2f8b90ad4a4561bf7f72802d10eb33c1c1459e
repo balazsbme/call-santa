@@ -1,0 +1,25 @@
+README.md
+  s_e07e30730be6fa::t_fd36f0f8331dd2 81-86,89-90,93-95,122-123
+  s_e07e30730be6fa::t_b25c6304a9dc7c 87-88,91-92
+  s_e07e30730be6fa::t_ee7d4d8483f102 96-121
+.dockerignore
+  s_e07e30730be6fa::t_77106cd327c11d 1-11
+Dockerfile
+  s_e07e30730be6fa::t_29744f17067443 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "242f8b90ad4a4561bf7f72802d10eb33c1c1459e",
+  "prompts": {},
+  "sessions": {
+    "s_e07e30730be6fa": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_c420c966-8bdc-4a75-b580-cb2db4b72e4b",
+        "model": "auto"
+      },
+      "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    }
+  }
+}
