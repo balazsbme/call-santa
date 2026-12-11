@@ -1,0 +1,46 @@
+.env.example
+  s_3e14343c5e85b8::t_c09f50789fb11a 9-11
+README.md
+  s_3e14343c5e85b8::t_a394416908887f 35
+  s_3e14343c5e85b8::t_cbb3ce7cd3af12 20
+  s_3e14343c5e85b8::t_18dcd986558d1a 75,78,80
+  s_3e14343c5e85b8::t_ad50798bed9994 77
+  s_3e14343c5e85b8::t_93a8ea4d1cdb74 59
+  s_3e14343c5e85b8::t_5b3687b08a3d7b 121,125
+  s_3e14343c5e85b8::t_d1ba268b4599ba 150-151
+  s_3e14343c5e85b8::t_13bd1c2c42a010 108
+  s_3e14343c5e85b8::t_cd84ba310d7457 152
+  s_3e14343c5e85b8::t_a2c89b4760590a 142-149,153-155
+setup.js
+  s_3e14343c5e85b8::t_7c204387062d90 231
+  s_3e14343c5e85b8::t_aa84dd58350931 88-97
+  s_3e14343c5e85b8::t_c415a6e733e5e3 262
+  s_3e14343c5e85b8::t_5a38b082c86961 209
+  s_3e14343c5e85b8::t_ff77d98eec89eb 33,41-42
+  s_3e14343c5e85b8::t_0bfc09505d85c6 59-60
+  s_3e14343c5e85b8::t_153cfb075d8611 43
+index.js
+  s_3e14343c5e85b8::t_7744641ac864f2 254,259
+  s_3e14343c5e85b8::t_1223ae6c050ba0 246-253,255-258,260-267
+  s_3e14343c5e85b8::t_c1d074c21b7361 209-212,217-218,223-225,228-231,239,242
+  s_3e14343c5e85b8::t_917ef890dd16d8 43-50
+  s_3e14343c5e85b8::t_a669e3d12f9d6a 5
+  s_3e14343c5e85b8::t_b61073c2869224 237
+  s_3e14343c5e85b8::t_9c63be7e8f68e2 213-216,219-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c93a43bec776b1bae1abd0fd2f60d9028954339c",
+  "prompts": {},
+  "sessions": {
+    "s_3e14343c5e85b8": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_6a2ea415-307a-4809-b8a3-f0fa54bd4345",
+        "model": "auto"
+      },
+      "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    }
+  }
+}
